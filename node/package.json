@@ -1,0 +1,13 @@
+{
+  "name": "meridian-drift-equities",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "bind": "node node/bind.mjs",
+    "bot": "node node/bot.mjs"
+  }
+}

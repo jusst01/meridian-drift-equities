@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Bot state and runtime logs
+bot-state.json
+*.log
+
+# Environment and local config
+.env
+
+# OS metadata
+.DS_Store
+PREDICTED.json
+
